@@ -18,8 +18,8 @@ public sealed class DeceiverOptions : AbstractOptionGroup<DeceiverRole>
     }
 
     public override string GroupName => "Deceiver Options";
-
-    [ModdedEnumOption<DeceiverRoleDisplayed>("Deceiver Shows As", (DeceiverRoleDisplayed[]?)null, ["Investigator", "Random Crew"])]
+    
+    [ModdedEnumOption("Deceiver Shows As", typeof(DeceiverRoleDisplayed), ["Investigator", "Random Crew"])]
     public DeceiverRoleDisplayed DeceiverDisplayedAs { get; set; } = DeceiverRoleDisplayed.RandomCrew;
 
     [ModdedToggleOption("Deceive Crew Killing")]

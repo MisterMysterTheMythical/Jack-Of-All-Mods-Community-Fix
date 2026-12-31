@@ -5,10 +5,8 @@ using HarmonyLib;
 using JAM.Achievements;
 using JAM.Assets;
 using JAM.CommsPatches;
-using JAM.Roles.Crewmate;
 using MiraAPI;
 using MiraAPI.PluginLoading;
-using MiraAPI.Roles;
 using MiraAPI.Translation;
 using PerfectComms.Api;
 using Reactor;
@@ -30,15 +28,13 @@ namespace JAM;
 [BepInDependency(MiraApiPlugin.Id)]
 [BepInDependency(TownOfUsPlugin.Id)]
 [BepInDependency("com.edgetel.perfectcomms", BepInDependency.DependencyFlags.SoftDependency)]
-[BepInDependency("com.divani.mods", BepInDependency.DependencyFlags.SoftDependency)]
 [ReactorModFlags(ModFlags.RequireOnAllClients)]
 public partial class Plugin : BasePlugin, IMiraPlugin
 {
-    public static bool DivaniLoaded { get; private set; }
     public string GetAbbreviatedModName() =>
         $"<b><color=#00FF00>JAM</color></b>";
     public static CultureInfo Culture => TownOfUs.TownOfUsPlugin.Culture;
-    public string OptionsTitleText => "Jack of All Mods - Community Fix";
+    public string OptionsTitleText => "Jack of All Mods";
     public static bool IsDevBuild => false;
 
     public ConfigFile GetConfigFile()
@@ -65,7 +61,6 @@ public partial class Plugin : BasePlugin, IMiraPlugin
         
         AchievementsAPIHelper.RegisterMod(JamAchievementGroups.Tab, JamAchievements.All);
         PerfectCommsSetup();
-        DivaniSetup();
     }
     private static async Task ConstantlyError(string e)
     {
@@ -86,14 +81,6 @@ public partial class Plugin : BasePlugin, IMiraPlugin
             return;
 
         PerfectCommsVoiceIntegration.Register();
-    }
-
-    void DivaniSetup()
-    {
-        if (!IL2CPPChainloader.Instance.Plugins.ContainsKey("com.divani.mods"))
-            return;
-
-        DivaniLoaded = true;
     }
 
     [HarmonyPatch(typeof(MiraLocaleManager), "Get", [typeof(string), typeof(string)])]

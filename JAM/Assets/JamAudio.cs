@@ -14,6 +14,6 @@ public static class JamAudio
 {
     private const string ShortPath = "JAM.Resources.Audio";
 
-    public static LoadableAsset<AudioClip> JackOfAllIntro { get; } = new LoadableAudioResourceAsset($"{ShortPath}.JackOfAllIntro.wav", typeof(JamAudio).Assembly);
-    public static LoadableAsset<AudioClip> ForbearingIntro { get; } = new LoadableAudioResourceAsset($"{ShortPath}.ForbearingIntro.wav", typeof(JamAudio).Assembly);
+    public static LoadableAsset<AudioClip> JackOfAllIntro => new LoadableAudioResourceAsset($"{ShortPath}.JackOfAllIntro.wav");
+    public static LoadableAsset<AudioClip> ForbearingIntro => new LoadableAudioResourceAsset($"{ShortPath}.ForbearingIntro.wav");
 }

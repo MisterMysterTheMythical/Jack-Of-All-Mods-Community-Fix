@@ -14,10 +14,10 @@ public sealed class MicromanagerOptions : AbstractRoleOptionGroup<MicromanagerRo
     [ModdedNumberOption("Tasks per Managed Task", 1f, 3f)]
     public float NumTasksPerManagedTask { get; set; } = 1f;
 
-    [ModdedEnumOption<MicromanagerRoleCrewType>("Can Manage", (MicromanagerRoleCrewType[]?)null, ["Alive Crew", "Dead Crew", "Any Crew"])]
+    [ModdedEnumOption("Can Manage", typeof(MicromanagerRoleCrewType), ["Alive Crew", "Dead Crew", "Any Crew"])]
     public MicromanagerRoleCrewType MicromanagerManagesCrewTasks { get; set; } = MicromanagerRoleCrewType.AliveCrew;
 
-    [ModdedEnumOption<MicromanagerRoleClickableType>("Can Be Clicked By", (MicromanagerRoleClickableType[]?)null, ["Non Crew", "Imps Only"])]
+    [ModdedEnumOption("Can Be Clicked By", typeof(MicromanagerRoleClickableType),["Non Crew", "Imps Only"])]
     public MicromanagerRoleClickableType MicromanagerCanBeClickedBy { get; set; } = MicromanagerRoleClickableType.NonCrew;
 
     [ModdedNumberOption("Extra Common Tasks", 0, 8)]
