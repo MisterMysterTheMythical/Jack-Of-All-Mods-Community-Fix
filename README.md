@@ -1,5 +1,5 @@
 > [!NOTE]
-> This is a FORK of Jack Of All Mods that aims to fix the mod and port it to the newest version and has zero affiliation with K2.
+> This is a FORK of Jack Of All Mods that aims to fix the mod and port it to the newest version(Hopefully every TOU:M Update) and has zero affiliation with K2.
 > There will not be any new roles, options, anything. Only fixes.
 > Do not contact PurelyK2 or anyone for issues inside this mod.
 >
@@ -52,16 +52,6 @@
 </p>
 
 -----------------------
-
-# Releases
-
-**Disclaimer: The mod is *not* guaranteed to work on the latest versions of Among Us when the game updates.**
-
-| Among Us          | Mod Version | Download Link                                                           |
-|-------------------|-------------|-------------------------------------------------------------------------|
-| 17.4.             | 1.0.0      | [Download](https://www.youtube.com/watch?v=E4WlUXrJgy4)  |
------------------------
-
 # Contributions & Credits
 
 [Jack-Of-All-Mods](https://github.com/PurelyK2/Jack-Of-All-Mods) - Literally what the mod is a fork of.\
