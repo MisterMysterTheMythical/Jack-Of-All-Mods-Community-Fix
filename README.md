@@ -1,18 +1,12 @@
 > [!NOTE]
-> This mod was created with the help of AI as a tool, all art and assets are and will be made by HUMANS.\
-> This repo is an addon of [Town of Us Mira]([https://github.com/AU-Avengers/Town-Of-Us-Reactivated](https://github.com/AU-Avengers/TOU-Mira)) and is currently under development, expect bugs.\
+> This is a FORK of Jack Of All Mods that aims to fix the mod and port it to the newest version and has zero affiliation with K2.
+> There will not be any new roles, options, anything. Only fixes.
+> Do not contact PurelyK2 or anyone for issues inside this mod.
+>
+> Original Note:
+> This mod was created with the help of AI as a tool, all art and assets are and will be made by HUMANS.
+> This repo is an addon of Town of Us Mira and is currently under development, expect bugs.
 > This mod is ONLY available on PC Among Us.
-
------------------------
-> Logo goes here
-<!-- <div align="center">
-
-<br/> -->
-
-
-> [!TIP]
-> Join the Jack Of All Mods [Discord]([https://discord.gg/3s9ekkTkU]) if you have any problems or suggestions for the mod!
------------------------
 
 # Contents
 
@@ -70,6 +64,7 @@
 
 # Contributions & Credits
 
+[Jack-Of-All-Mods](https://github.com/PurelyK2/Jack-Of-All-Mods) - Literally what the mod is a fork of.\
 [MiraAPI](https://github.com/All-Of-Us-Mods/MiraAPI) - The primary framework of the mod\
 [DivaniNL](https://github.com/DivaniNL) - For some bits of Memento, Workhorse and Revenant code.\
 [Mehzz](https://www.youtube.com/watch?v=E4WlUXrJgy4) - For a bit of extra tasks code.\
