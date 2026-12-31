@@ -2,19 +2,9 @@
   "version": 1,
   "dependencies": {
     "net6.0": {
-      "AllOfUs.MiraAPI": {
-        "type": "Direct",
-        "requested": "[0.4.3, )",
-        "resolved": "0.4.3",
-        "contentHash": "M6RFA9U7Sps+y2BmIhQAYnaYdmJjtfOhdoqdtwCgAOxkZAt8olytYjaA7P+v65OkonqmMDM+p3ruiLLz3RXZ+g==",
-        "dependencies": {
-          "BepInEx.Unity.IL2CPP": "6.0.0-be.735",
-          "Reactor": "2.5.0-ci.371"
-        }
-      },
       "AmongUs.GameLibs.Steam": {
         "type": "Direct",
-        "requested": "[2026.8.18, )",
+        "requested": "[2025.6.10, )",
         "resolved": "2026.8.18",
         "contentHash": "sSGu2zGYvLboOc83PzPxQ0yGsK1YrhIO/538Tfzc/5FKfEbGCtCQErcKV0wdiYZCHGpCe561RzzfrBtp46jcgQ=="
       },
@@ -47,11 +37,17 @@
           "Samboy063.Cpp2IL.Core": "2022.1.0-pre-release.19"
         }
       },
+      "PerfectComms.Api": {
+        "type": "Direct",
+        "requested": "[4.1.7.1, )",
+        "resolved": "4.1.7.1",
+        "contentHash": "hFiGEEcQa0p8AdCPtVwWpfnIWtiSP0H5jZAKZ4mMcHxvc8O0wfC5xvG7B3X6MWdEDi+8K4OJ4kX6EolgSQhfEg=="
+      },
       "Reactor": {
         "type": "Direct",
-        "requested": "[2.5.0-ci.371, )",
-        "resolved": "2.5.0-ci.371",
-        "contentHash": "LMKHi2CPACJJkBK117HT6zKS8mkv1c/RUZusYlnFExS2nGCD/haqf+YkTXyK561T5+BSg0m0R4ubSG30cdYDNg==",
+        "requested": "[2.5.0-ci.384, )",
+        "resolved": "2.5.1-ci.384",
+        "contentHash": "OtNSjFanbNnphBnJwRrRpANLjk7x/DwG/6RJHLBrJzGwZrhdr3Qgr3YPFCqMTEri3cYSfgytu9rU8pP5HG96Dg==",
         "dependencies": {
           "BepInEx.Unity.IL2CPP": "6.0.0-be.735"
         }
@@ -61,17 +57,6 @@
         "requested": "[10.12.0.118525, )",
         "resolved": "10.12.0.118525",
         "contentHash": "uP38bsYegQBk8WOM6LYIAht6hrA7tcJgep/WuifPJjhjtjysPUP/iM/c1+P2+llNIDmm1s8Xh86+WG3K71eycw=="
-      },
-      "TownOfUsMira": {
-        "type": "Direct",
-        "requested": "[1.7.1, )",
-        "resolved": "1.7.1",
-        "contentHash": "qRKWOM4FCqkUQ3SHzo/EzVzGM2i/Xwo8FfIl2846knrHJKATkxTitCQrXOjn4KnFu3yM8l+GQ1sh7v9RfOlNdg==",
-        "dependencies": {
-          "AllOfUs.MiraAPI": "0.4.3",
-          "BepInEx.Unity.IL2CPP": "6.0.0-be.735",
-          "Reactor": "2.5.0-ci.371"
-        }
       },
       "AsmResolver": {
         "type": "Transitive",
@@ -920,6 +905,20 @@
           "Microsoft.NETCore.Platforms": "1.1.0",
           "Microsoft.NETCore.Targets": "1.1.0",
           "System.Runtime": "4.3.0"
+        }
+      },
+      "AllOfUs.MiraAPI": {
+        "type": "Project",
+        "dependencies": {
+          "BepInEx.Unity.IL2CPP": "[6.0.0-be.735, )",
+          "Reactor": "[2.5.0-ci.371, )"
+        }
+      },
+      "CloneC.AchievementsAPI": {
+        "type": "Project",
+        "dependencies": {
+          "BepInEx.Unity.IL2CPP": "[6.0.0-be.735, )",
+          "Reactor": "[2.5.0-ci.384, )"
         }
       }
     }

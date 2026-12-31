@@ -50,6 +50,7 @@ public sealed class SnoopRole(IntPtr cppPtr) : CrewmateRole(cppPtr), ITownOfUsRo
         IconTmp = TmpSpriteUtils.CreateSpriteAsset(JamRoleIcons.Snoop.LoadAsset(), "JackOfAllMods.Roles.Crewmate.Snoop", 1.45f),
         IntroSound = TouAudio.SwooperActivateSound,
         Icon = JamRoleIcons.Snoop,
-        CanUseVent = OptionGroupSingleton<SnoopOptions>.Instance.SnoopCanVent
+        CanUseVent = OptionGroupSingleton<SnoopOptions>.Instance.SnoopCanVent,
+        HideSettings = Plugin.DivaniLoaded
     };
 }
