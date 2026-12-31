@@ -1,7 +1,7 @@
 > [!NOTE]
-> This is a FORK of Jack Of All Mods that aims to fix the mod and port it to the newest version(Hopefully every TOU:M Update) and has zero affiliation with K2.
+> This is a FORK of JAM that aims to fix the mod and port it to the newest version(Hopefully every TOU:M Update) and has zero affiliation with K2.
 > There will not be any new roles, options, anything. Only fixes.
-> Do not contact PurelyK2 or anyone for issues inside this mod.
+> Do not contact PurelyK2 or anyone affiliated with JAM for issues inside this mod, If you have to, Message me on Discord: mistermystermyster.
 >
 > Original Note:
 > This mod was created with the help of AI as a tool, all art and assets are and will be made by HUMANS.
